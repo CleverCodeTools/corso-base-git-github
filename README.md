@@ -17,11 +17,11 @@ Per seguire questo corso è necessario installare:
 Dopo aver installato `git`, dobbiamo configurare sia lo username che l'email utilizzando i seguenti comandi:
 
 ```bash
-# git config --global user.name <username>
-git config --global user.name "AntonioBerna"
+# git config --global user.name "AntonioBerna"
+git config --global user.name <username>
 
-# git config --global user.email <email>
-git config --global user.email "antoniobernardini@live.com"
+# git config --global user.email "antoniobernardini@live.com"
+git config --global user.email <email>
 ```
 
 > [!NOTE]
@@ -64,19 +64,25 @@ Per creare il repository conviene seguire il [corso su YouTube partendo dal minu
 Successivamente bisogna collegare il progetto `corso-base-git-github` al repository Github usando il comando:
 
 ```bash
-# git remote add origin <remote-url>
-git remote add origin https://github.com/CleverCodeTools/corso-base-git-github.git
+# git remote add origin https://github.com/CleverCodeTools/corso-base-git-github.git
+git remote add origin <remote-url>
 ```
 
-dove `<remote-url>` viene preso all'interno del repository GitHub cliccando sul bottone `Code`, di colore verde, e copiando il link sotto la voce `HTTPS`:
+dove `<remote-url>` viene preso all'interno del repository GitHub cliccando sul bottone `Code`, di colore verde, e copiando il link sotto la voce `HTTPS`.
+
+---
+
+### Esempio
 
 ![](.github/imgs/git-remote-add.png)
+
+---
 
 Infine occorre sincronizzare il progetto `corso-base-git-github` con il repository remote usando il seguente comando:
 
 ```bash
-# git pull origin <branch-name>
-git pull origin main
+# git pull origin main
+git pull origin <branch-name>
 ```
 
 > [!WARNING]
@@ -114,15 +120,33 @@ git add .
 Successivamente bisogna creare una commit relativa alle modifiche fatte (e quindi ai file aggiunti) con il comando:
 
 ```bash
-# git commit -m <msg>
-git commit -m "First release 🎉"
+# git commit -m "First release 🎉"
+git commit -m <msg>
 ```
 
 Infine per effettuare la vera e propria sincronizzazione tra il repository GitHub e la working directory usiamo il seguente comando:
 
 ```bash
-# git push origin <branch>
-git push origin main
+# git push origin main
+git push origin <branch>
 ```
 
+## E se modifico qualcosa all'interno della working directory?
 
+In questo caso operiamo come abbiamo visto prima, quindi:
+
+```bash
+git status
+```
+
+per vedere quali file o directory dobbiamo sincronizzare con il repository GitHub rispetto alla working directory.
+
+ed infine:
+
+```bash
+# git commit -m "Update something ⚡️"
+git commit -m <msg>
+
+# git push origin main
+git push origin <branch>
+```
