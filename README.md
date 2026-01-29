@@ -117,6 +117,11 @@ git add .
 > Questa cartella contiene tutte le configurazioni del repository come immagini, workflows, ...
 > Questo argomento verrà approfondito meglio durante il Corso Intermedio di Git & GitHub.
 
+> [!NOTE]
+> Un altro file che troverai nel repository è: `.gitattributes`.
+> In questo file è possibile specificare degli attributi relativi al repository.
+> Nel mio caso specifico che il linguaggio Markdown con il quale ho scritto questa documentazione deve essere rilevato da GitHub.
+
 Successivamente bisogna creare una commit relativa alle modifiche fatte (e quindi ai file aggiunti) con il comando:
 
 ```bash
@@ -150,3 +155,18 @@ git commit -m <msg>
 # git push origin main
 git push origin <branch>
 ```
+
+## E se cambio computer?
+
+Se cambi computer oppure lavori su due computer allo stesso progetto, ti basterà sincronizzare tutte le modifiche sul repository GitHub, usando il comando `git push`.
+Fatto ciò potrai usare il seguente comando:
+
+```bash
+# git clone https://github.com/CleverCodeTools/corso-base-git-github.git
+git clone <remote-url>
+```
+
+per clonare il repository fino all'ultima modifica effettuata (ultimo commit).
+
+> [!NOTE]
+> Si noti che `<remote-url>` è lo stesso che abbiamo analizzato [prima](#sincronizzare-la-working-directory-con-il-repository-github).
